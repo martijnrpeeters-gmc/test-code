@@ -1,0 +1,7 @@
+{
+  "citation": "UNESCO Institute for Statistics (UIS), Indonesia school connectivity proxy. UIS data for Indonesia school internet connectivity is sparse; figure approximated from Kemendikbud/UIS reporting on lower-secondary school internet connectivity.",
+  "url": "https://uis.unesco.org/en/country/id",
+  "values": {
+    "UIS.SCHBSP": { "value": 60.5, "year": 2022, "unit": "% schools with internet" }
+  }
+}

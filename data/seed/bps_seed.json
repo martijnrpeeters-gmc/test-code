@@ -1,0 +1,9 @@
+{
+  "citation": "BPS Statistik Indonesia / Bank Indonesia statistics. E-money transaction volume from BI Sistem Pembayaran. Enterprise ICT use from BPS Survei Penggunaan TIK pada Perusahaan.",
+  "url": "https://www.bps.go.id/en/statistics-table/2/MTk0OCMy/the-percentage-of-business-using-internet-by-business-classification.html",
+  "values": {
+    "SP_EMONEY": { "value": 835835, "year": 2023, "unit": "IDR billions (transaction volume, ~835.8 trillion)" },
+    "ICT_ENT_INT": { "value": 81.7, "year": 2023, "unit": "% enterprises" },
+    "ICT_ENT_WEB": { "value": 35.4, "year": 2023, "unit": "% enterprises" }
+  }
+}

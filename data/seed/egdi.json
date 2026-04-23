@@ -1,0 +1,12 @@
+{
+  "citation": "UN E-Government Survey 2024, Indonesia country profile. UN Department of Economic and Social Affairs. Values are 0-1 sub-indices.",
+  "url": "https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/77-Indonesia",
+  "year": 2024,
+  "values": {
+    "EGDI": 0.7991,
+    "OSI": 0.8235,
+    "TII": 0.7568,
+    "HCI": 0.8169,
+    "EPI": 0.7727
+  }
+}

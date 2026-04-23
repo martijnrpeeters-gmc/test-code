@@ -1,0 +1,16 @@
+{
+  "citation": "World Bank Open Data (most recent published year for Indonesia, IDN). Used as a fallback floor when the live API is unreachable. Refresh in-place when stale.",
+  "url": "https://data.worldbank.org/country/indonesia",
+  "values": {
+    "IT.NET.USER.ZS":     { "value": 66.5,   "year": 2022, "unit": "% pop" },
+    "IT.CEL.SETS.P2":     { "value": 132.0,  "year": 2022, "unit": "per 100" },
+    "IT.NET.BBND.P2":     { "value": 4.9,    "year": 2022, "unit": "per 100" },
+    "FX.OWN.TOTL.ZS":     { "value": 51.8,   "year": 2021, "unit": "% adults" },
+    "FX.OWN.TOTL.DG.ZS":  { "value": 37.5,   "year": 2021, "unit": "% adults" },
+    "FX.OWN.TOTL.MO.ZS":  { "value": 9.0,    "year": 2021, "unit": "% adults" },
+    "IT.NET.SECR.P6":     { "value": 250,    "year": 2020, "unit": "per 1M" },
+    "SE.TER.ENRR":        { "value": 36.4,   "year": 2018, "unit": "% gross" },
+    "GB.XPD.RSDV.GD.ZS":  { "value": 0.28,   "year": 2018, "unit": "% GDP" },
+    "TX.VAL.TECH.MF.ZS":  { "value": 8.6,    "year": 2021, "unit": "% mfg exports" }
+  }
+}

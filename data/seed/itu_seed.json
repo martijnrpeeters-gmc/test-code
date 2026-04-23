@@ -1,0 +1,10 @@
+{
+  "citation": "ITU DataHub, Indonesia country data (2022-2023 latest published). Mobile broadband and bandwidth from ITU World Telecommunication / ICT Indicators database.",
+  "url": "https://datahub.itu.int/data/?e=IDN",
+  "values": {
+    "MBB_subs_per_100": { "value": 144.4, "year": 2022, "unit": "per 100 inhabitants" },
+    "Int_bw_per_user": { "value": 122, "year": 2022, "unit": "kbit/s per Internet user" },
+    "Indv_bought_online": { "value": 27.6, "year": 2022, "unit": "% individuals (last 12mo)" },
+    "Indv_ict_skills_basic": { "value": 32.5, "year": 2022, "unit": "% individuals" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "citation": "GSMA Intelligence, Mobile Connectivity Index 2023 — Indonesia. Pillar scores are 0-100.",
+  "url": "https://www.mobileconnectivityindex.com/?id=indonesia",
+  "year": 2023,
+  "values": {
+    "MCI.OVERALL": 70.4,
+    "MCI.INFRA": 70.1,
+    "MCI.AFFORD": 76.5,
+    "MCI.READINESS": 65.3,
+    "MCI.CONTENT": 69.8
+  }
+}
