@@ -17,6 +17,24 @@ pnpm dev            # http://localhost:3000
 A snapshot is committed to `data/snapshot.json` so the dashboard builds
 and runs without ever touching the network.
 
+## Deploy (zero-server, static)
+
+The app is configured as a pure **static export** (`next.config.ts`:
+`output: "export"`). `pnpm build` emits an `out/` directory containing plain
+HTML, JS and `snapshot.json` — no Node runtime required at serve time.
+
+From an iPad (browser-only workflow):
+
+- **Cloudflare Pages** — connect the GitHub repo, set build command
+  `pnpm build`, output directory `out`. Free tier, custom domain supported.
+- **Netlify** — connect the repo, build command `pnpm build`, publish
+  directory `out`. Or drag-and-drop the `out/` folder at app.netlify.com/drop.
+- **GitHub Pages** — push `out/` to the `gh-pages` branch via the
+  GitHub Actions `actions/deploy-pages` workflow.
+
+The JSON snapshot is served as a static file at `/snapshot.json` after build
+(copied from `data/snapshot.json` by the `prebuild` script).
+
 ## Data sources
 
 | Source                                | Auth          | Mode in v1                |
